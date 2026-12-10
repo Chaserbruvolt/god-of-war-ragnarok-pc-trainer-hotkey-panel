@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chaserbruvolt.github.io/god-of-war-ragnarok-pc-trainer-hotkey-panel/sitemap.xml
